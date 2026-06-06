@@ -1,0 +1,7 @@
+Place the MySQL Connector/J JAR file here.
+
+Download from: https://dev.mysql.com/downloads/connector/j/
+
+File to place: mysql-connector-j-x.x.x.jar
+
+See README.md for full instructions.
